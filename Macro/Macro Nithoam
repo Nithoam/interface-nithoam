@@ -1,0 +1,40 @@
+## Priest
+
+#showtooltip Purify
+/cast [@mouseover,help][@target,help][] Purify
+
+#showtooltip Void Eruption
+/use Lily of the Eternal Weave
+/use Fleeting Tempered Potion
+/cast [target=target,harm,nodead] Void Eruption
+
+#showtooltip Dark Ascension
+/use Signet of the Priory
+/cast [target=target,harm,nodead] Dark Ascension
+
+#showtooltip 
+/use Dispersion
+/Cancelaura Dispersion
+
+#showtooltip Evangelism
+/use Lily of the Eternal Weave
+/cast Evangelism
+
+/cancelaura Spirit of redemption
+
+#showtooltip Leap of Faith
+/cast [@mouseover,help][@target,help][] Leap of Faith
+
+#showtooltip Emprise
+/cast [@mouseover,help][@target,help][] Emprise
+
+#showtooltip
+/cast [@player] Angelic Feather
+
+#showtooltip void shift
+/cast [@mouseover,help][@target,help][] void shift
+
+#showtooltip Power Infusion
+/cast [@mouseover,help][@target,help] Power Infusion
+
+## Shaman
